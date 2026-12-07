@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep this property website as a single TanStack Start homepage with hash-linked sections; do not add page routes because the guest journey is intentionally one-page.
+- Import supplied property photographs directly as local image files; do not add JSON-based image manifests because the owner requires ordinary images rendered from direct imports.
